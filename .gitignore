@@ -1,0 +1,15 @@
+# Blender backups and work files
+*.blend1
+*_pre_v*.blend
+*.bak
+*.bak_*
+*.pre_v*
+# Reference material - never redistribute
+Source/reference/
+*.pdf
+# Logs and OS clutter
+*.log
+Thumbs.db
+desktop.ini
+# Release zips (attach them to a GitHub release instead)
+*.zip

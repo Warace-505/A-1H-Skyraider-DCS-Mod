@@ -1,0 +1,32 @@
+A-1H Skyraider - AI aircraft mod for DCS World
+==============================================
+
+CREDIT - ORIGINAL 3D MODEL
+   "Douglas A-1 Skyraider" by Rhine_Lab_Muelsyse
+   https://sketchfab.com/3d-models/douglas-a-1-skyraider-226b22725393425c91508a1beebcb1dc
+   License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+   https://creativecommons.org/licenses/by/4.0/
+   This mod uses an ADAPTED version of that model. Changes made: converted to the
+   DCS EDM format, split into animated parts, re-textured, and given damage parts,
+   wing fold, actuators and other additions (full list in README.txt).
+   The model part stays under CC BY 4.0. Nothing in this mod adds restrictions to it.
+
+THIS MOD'S OWN WORK
+   Lua files, textures, liveries, nose art, store shapes, damage model and all other
+   additions made for this mod - Copyright (c) 2026 R
+   License: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+   https://creativecommons.org/licenses/by-nc/4.0/
+
+   You may share and adapt this work, as long as you:
+   - give credit to R (this mod) AND to Rhine_Lab_Muelsyse (the original 3D model),
+   - link to the licenses,
+   - say what you changed, and
+   - do NOT use it for commercial purposes (no selling, no paywalls).
+
+NOT INCLUDED
+   No files from Eagle Dynamics, Crosstail Studios or any other DCS module are
+   included. Stock DCS weapons and shapes are referenced by name only and load
+   from the player's own DCS installation.
+
+This mod is not affiliated with, endorsed by or sponsored by Eagle Dynamics,
+Crosstail Studios, the US Navy, the US Air Force, or the original model's author.

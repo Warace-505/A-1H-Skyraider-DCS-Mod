@@ -1,0 +1,101 @@
+-- Simplified flight model for the AI A-1H.
+-- Engine block follows the stock DCS TF-51D AI format ("Piston"), scaled for the
+-- 2,700 hp Wright R-3350 and a 4.1 m four-blade propeller. Tune after test flights.
+A1H_SFM =
+{
+    aerodynamics =
+    {
+        Cy0      = 0.1,
+        Mzalfa   = 4.355,
+        Mzalfadt = 0.8,
+        kjx      = 2.25,
+        kjz      = 0.00125,
+        Czbe     = -0.016,
+        cx_gear  = 0.0300,
+        cx_flap  = 0.095,
+        cy_flap  = 0.35,
+        cx_brk   = 0.10,   -- big dive brakes
+        table_data =
+        {
+        --    M     Cx0     Cya     B      B4     Omxmax  Aldop  Cymax
+            { 0.0,  0.0250, 0.0780, 0.060, 0.012, 0.15,   20.0,  1.50 },
+            { 0.2,  0.0250, 0.0780, 0.060, 0.012, 0.75,   20.0,  1.50 },
+            { 0.3,  0.0255, 0.0760, 0.060, 0.015, 1.10,   18.0,  1.30 },
+            { 0.4,  0.0265, 0.0790, 0.055, 0.020, 1.15,   17.0,  1.15 },
+            { 0.5,  0.0300, 0.0810, 0.055, 0.025, 1.00,   16.0,  1.05 },
+            { 0.6,  0.0450, 0.0820, 0.080, 0.060, 0.80,   12.0,  0.85 },
+            { 0.7,  0.0800, 0.0780, 0.200, 0.300, 0.50,    8.0,  0.50 },
+            { 0.9,  0.1300, 0.0730, 0.560, 3.000, 0.08,    3.0,  0.20 },
+        },
+    },
+    engine =
+    {
+        Nmg      = 23.0,
+        MinRUD   = 0,
+        MaxRUD   = 1,
+        MaksRUD  = 1,
+        ForsRUD  = 1,
+        type     = "Piston",
+        hMaxEng  = 9.0,
+        dcx_eng  = 0.0020,
+        cemax    = 0.37,
+        cefor    = 0.37,
+        dpdh_m   = 1800,
+        dpdh_f   = 1800,
+        k_adiab_1        = 0.037923,
+        k_adiab_2        = 0.0562,
+        MAX_Manifold_P_1 = 155774,
+        MAX_Manifold_P_2 = 206570,
+        MAX_Manifold_P_3 = 226648,
+        k_after_cool     = 0.54,
+        Displ            = 55,
+        k_Eps            = 6.7,
+        Stroke           = 0.160,
+        V_pist_0         = 12,
+        Nu_0             = 1.2,
+        Nu_1             = 0.9,
+        Nu_2             = 0.001,
+        N_indic_0        = 1850000,
+        N_fr_0           = 0.072,
+        N_fr_1           = 0.02,
+        Init_Mom         = 400,
+        D_prop           = 4.11,
+        MOI_prop         = 110,
+        k_gearbox        = 2.286,
+        P_oil            = 495438,
+        k_boost          = 3,
+        k_cfug           = 0.003,
+        k_oil            = 0.00004,
+        k_piston         = 3000,
+        k_reg            = 0.003,
+        k_vel            = 0.017,
+        table_data =
+        {
+        --   M      Pmax
+            { 0.0,  27000.0 },
+            { 0.1,  25000.0 },
+            { 0.2,  22500.0 },
+            { 0.3,  20500.0 },
+            { 0.4,  18500.0 },
+            { 0.5,  16500.0 },
+            { 0.6,  14000.0 },
+            { 0.7,  11000.0 },
+            { 0.9,   6000.0 },
+            { 1.9,   3000.0 },
+        },
+        Startup_Prework = 15.0,
+        Startup_RPMs = {
+            { 0.0, 0 }, { 1.0, 60 }, { 7.0, 60 }, { 9.0, 400 }, { 11.0, 800 }, { 15.0, 550 },
+        },
+        Startup_Ignition_Time = 8.0,
+        Shutdown_Duration     = 9.8,
+        Nominal_RPM           = 2900.0,
+        prop_pitch_min        = 20.0,
+        prop_pitch_max        = 60.0,
+        prop_pitch_feather    = 60.0,
+        prop_blades_count     = 4,
+        prop_locations        = {
+            { 3.33, -0.05, 0.0 }, { 0.0, 0.0, math.rad(-1.5) },
+        },
+    },
+}
